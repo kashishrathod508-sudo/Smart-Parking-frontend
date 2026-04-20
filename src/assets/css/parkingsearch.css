@@ -1,0 +1,156 @@
+/* Page layout */
+.parking-page {
+  min-height: 100vh;
+  padding: 32px 16px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: #f4f6fb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Title */
+.parking-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* Search bar */
+.parking-search-bar {
+  display: flex;
+  gap: 8px;
+  max-width: 480px;
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.parking-input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.parking-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.2);
+}
+
+.parking-button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease, transform 0.05s ease;
+}
+
+.parking-button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.parking-button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.parking-button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Status text */
+.parking-status {
+  min-height: 20px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: #4b5563;
+}
+
+/* Results list */
+.parking-results {
+  width: 100%;
+  max-width: 600px;
+}
+
+/* Card */
+.parking-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.06);
+  border: 1px solid #e5e7eb;
+}
+
+/* Card header */
+.parking-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.parking-card-header strong {
+  font-size: 15px;
+  color: #111827;
+}
+
+.parking-location {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Card body */
+.parking-card-body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.parking-available {
+  font-size: 13px;
+  color: #15803d;
+  font-weight: 600;
+}
+
+.parking-no-slots {
+  font-size: 13px;
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+.parking-price {
+  font-size: 13px;
+  color: #374151;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .parking-page {
+    padding: 24px 12px;
+  }
+
+  .parking-search-bar {
+    flex-direction: column;
+  }
+
+  .parking-button {
+    width: 100%;
+  }
+
+  .parking-card-body {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}

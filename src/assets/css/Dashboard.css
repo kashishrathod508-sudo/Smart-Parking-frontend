@@ -1,0 +1,490 @@
+.dashboard-page {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: #0f172a;
+  background-color: #ffffff;
+}
+
+/* reuse header styles from HomePage */
+.hh-header {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.hh-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.hh-logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0f172a;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.hh-menu {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  justify-content: center;
+}
+
+.hh-menu-item {
+  font-size: 0.9rem;
+  color: #4b5563;
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 9999px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+
+.hh-menu-item:hover {
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+.hh-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+.hh-btn {
+  font-size: 0.85rem;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  border: 1px solid transparent;
+  background-color: transparent;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.hh-btn-login {
+  border-color: #0f172a;
+  color: #0f172a;
+}
+
+.hh-btn-login:hover {
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.hh-profile {
+  position: relative;
+}
+
+.hh-profile-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  border: 1px solid #e5e7eb;
+  background-color: #f9fafb;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #374151;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.hh-profile-trigger:hover {
+  background-color: #eef2ff;
+  border-color: #c7d2fe;
+}
+
+.hh-avatar {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background-color: #4f46e5;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.hh-profile-label {
+  max-width: 80px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hh-profile-caret {
+  font-size: 0.6rem;
+}
+
+.hh-profile-menu {
+  position: absolute;
+  top: 110%;
+  right: 0;
+  min-width: 170px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+  padding: 6px 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(4px);
+  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+  z-index: 20;
+}
+
+.hh-profile:hover .hh-profile-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.hh-profile-item {
+  width: 100%;
+  display: block;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  text-align: left;
+  color: #374151;
+  text-decoration: none;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.hh-profile-item:hover {
+  background-color: #f3f4f6;
+}
+
+.hh-profile-logout {
+  color: #b91c1c;
+}
+
+.hh-cart {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  border: 1px solid #e5e7eb;
+  color: #111827;
+  font-size: 0.85rem;
+  transition: background-color 0.15s ease, border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.hh-cart:hover {
+  background-color: #f3f4f6;
+  border-color: #d1d5db;
+}
+
+.hh-cart-icon {
+  font-size: 1rem;
+}
+
+.hh-cart-label {
+  font-weight: 500;
+}
+
+/* MAIN */
+.dash-main {
+  max-width: 1200px;
+  margin: 24px auto 40px;
+  padding: 0 24px;
+}
+
+/* HERO SECTION (top of dashboard) */
+.dash-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.dash-kicker {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6366f1;
+  font-weight: 600;
+}
+
+.dash-title {
+  font-size: 2rem;
+  margin-top: 6px;
+  color: #0f172a;
+}
+
+.dash-subtitle {
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: #4b5563;
+  max-width: 32rem;
+}
+
+.dash-map-placeholder {
+  width: 100%;
+  min-height: 180px;
+  border-radius: 20px;
+  border: 1px dashed #cbd5f5;
+  background: radial-gradient(circle at top left, #1e293b, #020617);
+  color: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+}
+
+/* FILTERS */
+.dash-filters {
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  background-color: #f9fafb;
+}
+
+.dash-filter-group {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.dash-checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.dash-checkbox input {
+  width: 15px;
+  height: 15px;
+  accent-color: #4f46e5;
+}
+
+.dash-vehicle-type {
+  gap: 8px;
+}
+
+.dash-filter-label {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.dash-pill {
+  border-radius: 9999px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  border: 1px solid #d1d5db;
+  background-color: #ffffff;
+  color: #374151;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.dash-pill-active {
+  background-color: #4f46e5;
+  border-color: #4f46e5;
+  color: #ffffff;
+}
+
+/* LOTS LIST */
+.dash-lots {
+  margin-top: 10px;
+}
+
+.dash-lots-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 12px;
+}
+
+.dash-lots-header h2 {
+  font-size: 1.4rem;
+}
+
+.dash-lots-header p {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.dash-lots-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+
+.dash-lot-card {
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  background-color: #ffffff;
+  padding: 14px 16px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dash-lot-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.dash-lot-name {
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.dash-lot-address {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.dash-lot-distance {
+  font-size: 0.8rem;
+  color: #9ca3af;
+  margin-top: 2px;
+}
+
+.dash-lot-availability {
+  text-align: right;
+}
+
+.dash-lot-available {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #16a34a;
+  display: block;
+  line-height: 1;
+}
+
+.dash-lot-label {
+  font-size: 0.75rem;
+  color: #22c55e;
+}
+
+.dash-lot-total {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+/* tags */
+.dash-lot-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.dash-tag {
+  padding: 4px 8px;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  border: 1px solid transparent;
+}
+
+.dash-tag-type {
+  border-color: #e5e7eb;
+  color: #374151;
+}
+
+.dash-tag-ev {
+  background-color: #eef2ff;
+  color: #4338ca;
+  border-color: #c7d2fe;
+}
+
+.dash-tag-handicap {
+  background-color: #ecfdf3;
+  color: #15803d;
+  border-color: #bbf7d0;
+}
+
+/* actions */
+.dash-lot-actions {
+  margin-top: 4px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.dash-btn-primary,
+.dash-btn-secondary {
+  font-size: 0.85rem;
+  padding: 6px 12px;
+  border-radius: 9999px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.dash-btn-primary {
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.dash-btn-primary:hover {
+  background-color: #111827;
+}
+
+.dash-btn-secondary {
+  background-color: #ffffff;
+  color: #111827;
+  border-color: #d1d5db;
+}
+
+.dash-btn-secondary:hover {
+  background-color: #f3f4f6;
+}
+
+.dash-empty {
+  border-radius: 16px;
+  border: 1px dashed #cbd5e1;
+  padding: 18px;
+  font-size: 0.9rem;
+  color: #64748b;
+  text-align: center;
+}
+
+/* responsive */
+@media (max-width: 960px) {
+  .hh-menu {
+    display: none;
+  }
+
+  .dash-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dash-lot-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .dash-lot-availability {
+    text-align: left;
+  }
+}

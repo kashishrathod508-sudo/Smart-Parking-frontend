@@ -1,0 +1,192 @@
+/* Root: full viewport, light background like your site */
+.pd-root {
+  min-height: 100vh;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: #f4f6fb; /* light gray/blue */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* Main shell: white card, blue accent, wide layout */
+.pd-shell {
+  margin-top: 40px;
+  margin-bottom: 40px;
+  width: 100%;
+  max-width: 1120px;
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+  padding: 32px 32px 36px;
+  color: #111827;
+  box-sizing: border-box;
+}
+
+/* Header */
+.pd-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.pd-title {
+  font-size: 28px;
+  line-height: 1.1;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 6px;
+}
+
+.pd-address {
+  margin: 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.pd-price-pill {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid #bfdbfe;
+  background: #eff6ff;
+  color: #1d4ed8; /* blue like CTA buttons */
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Sections */
+.pd-section {
+  margin-top: 20px;
+}
+
+.pd-section--two-col {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.1fr);
+  gap: 24px;
+}
+
+.pd-section-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.pd-text {
+  font-size: 14px;
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+/* Details block */
+.pd-details-block {
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  padding: 12px 14px;
+}
+
+.pd-detail-row + .pd-detail-row {
+  margin-top: 8px;
+}
+
+.pd-detail-label {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #9ca3af;
+  margin-bottom: 2px;
+}
+
+.pd-detail-value {
+  font-size: 13px;
+  color: #111827;
+}
+
+/* Slot cards */
+.pd-slot-grid {
+  margin-top: 8px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.pd-slot-card {
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  padding: 12px 14px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+.pd-slot-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.pd-slot-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.pd-slot-price {
+  font-size: 13px;
+  color: #1d4ed8;
+}
+
+.pd-slot-body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pd-slot-available {
+  font-size: 12px;
+  font-weight: 600;
+  color: #15803d;
+}
+
+.pd-slot-unavailable {
+  font-size: 12px;
+  font-weight: 600;
+  color: #b91c1c;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .pd-shell {
+    margin-top: 24px;
+    margin-bottom: 24px;
+    border-radius: 0;
+  }
+
+  .pd-section--two-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .pd-shell {
+    padding: 20px 16px 24px;
+  }
+
+  .pd-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pd-title {
+    font-size: 22px;
+  }
+}
